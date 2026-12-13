@@ -1,0 +1,461 @@
+{
+  "generated": "2026-12-12",
+  "coverage": {
+    "rows": 19494,
+    "countries": 221,
+    "countries_with_generation_2024": 197,
+    "countries_with_generation_2025": 91,
+    "first_year": 1700,
+    "last_year": 2025,
+    "sha256": "238177564d56b21fd40caaf9572ad8f8382421899462c68952294fcce4f2eea9",
+    "source_url": "https://catalog.ourworldindata.org/garden/energy/2026-09-10/owid_energy/owid_energy.csv"
+  },
+  "universe_size": 108,
+  "window": [
+    2014,
+    2024
+  ],
+  "countries_with_falling_fossil_share": 87,
+  "world_headlines": {
+    "base_year": 2015,
+    "last_year": 2025,
+    "fossil_share_base": 66.48007604724245,
+    "fossil_share_last": 57.39043737543756,
+    "wind_solar_share_base": 4.52305725196337,
+    "wind_solar_share_last": 17.284777023653934,
+    "clean_share_base": 33.51992605063567,
+    "clean_share_last": 42.6095652659579,
+    "generation_twh_base": 24002.349609375,
+    "generation_twh_last": 31772.349609375,
+    "carbon_intensity_base": 533.3800048828125,
+    "carbon_intensity_last": 458.2900085449219
+  },
+  "world_growth_by_source_twh": {
+    "coal": 1187.9,
+    "gas": 1381.3,
+    "oil": -291.7,
+    "nuclear": 278.6,
+    "hydro": 552.8,
+    "wind": 1883.5,
+    "solar": 2522.6,
+    "other_renewables": 254.9
+  },
+  "main_driver_counts": {
+    "Solar": 55,
+    "Wind": 25,
+    "Hydro": 14,
+    "Nuclear": 9,
+    "Bioenergy & other": 5
+  },
+  "top_movers": [
+    {
+      "country": "Netherlands",
+      "fossil_start": 84.58,
+      "fossil_end": 46.34,
+      "change_pp": -38.24,
+      "slope_pp_per_year": -4.16,
+      "r2": 0.91,
+      "generation_twh_end": 122.33,
+      "generation_growth_pct": 19.81
+    },
+    {
+      "country": "Venezuela",
+      "fossil_start": 44.13,
+      "fossil_end": 8.86,
+      "change_pp": -35.27,
+      "slope_pp_per_year": -3.97,
+      "r2": 0.84,
+      "generation_twh_end": 80.13,
+      "generation_growth_pct": -30.46
+    },
+    {
+      "country": "Belarus",
+      "fossil_start": 99.17,
+      "fossil_end": 62.68,
+      "change_pp": -36.49,
+      "slope_pp_per_year": -3.45,
+      "r2": 0.76,
+      "generation_twh_end": 45.82,
+      "generation_growth_pct": 31.89
+    },
+    {
+      "country": "United Arab Emirates",
+      "fossil_start": 99.73,
+      "fossil_end": 68.27,
+      "change_pp": -31.47,
+      "slope_pp_per_year": -3.2,
+      "r2": 0.78,
+      "generation_twh_end": 177.26,
+      "generation_growth_pct": 52.1
+    },
+    {
+      "country": "Denmark",
+      "fossil_start": 43.85,
+      "fossil_end": 10.81,
+      "change_pp": -33.04,
+      "slope_pp_per_year": -3.09,
+      "r2": 0.91,
+      "generation_twh_end": 35.06,
+      "generation_growth_pct": 9.43
+    },
+    {
+      "country": "Portugal",
+      "fossil_start": 39.05,
+      "fossil_end": 14.81,
+      "change_pp": -24.25,
+      "slope_pp_per_year": -2.74,
+      "r2": 0.51,
+      "generation_twh_end": 47.27,
+      "generation_growth_pct": -8.75
+    },
+    {
+      "country": "Jordan",
+      "fossil_start": 99.62,
+      "fossil_end": 75.92,
+      "change_pp": -23.7,
+      "slope_pp_per_year": -2.71,
+      "r2": 0.95,
+      "generation_twh_end": 23.67,
+      "generation_growth_pct": 29.56
+    },
+    {
+      "country": "Greece",
+      "fossil_start": 75.45,
+      "fossil_end": 50.77,
+      "change_pp": -24.68,
+      "slope_pp_per_year": -2.65,
+      "r2": 0.91,
+      "generation_twh_end": 57.08,
+      "generation_growth_pct": 15.03
+    },
+    {
+      "country": "Ecuador",
+      "fossil_start": 52.46,
+      "fossil_end": 27.56,
+      "change_pp": -24.9,
+      "slope_pp_per_year": -2.6,
+      "r2": 0.57,
+      "generation_twh_end": 32.66,
+      "generation_growth_pct": 35.01
+    },
+    {
+      "country": "Australia",
+      "fossil_start": 86.77,
+      "fossil_end": 64.92,
+      "change_pp": -21.85,
+      "slope_pp_per_year": -2.48,
+      "r2": 0.95,
+      "generation_twh_end": 281.64,
+      "generation_growth_pct": 13.73
+    },
+    {
+      "country": "Chile",
+      "fossil_start": 57.16,
+      "fossil_end": 29.96,
+      "change_pp": -27.2,
+      "slope_pp_per_year": -2.42,
+      "r2": 0.78,
+      "generation_twh_end": 88.62,
+      "generation_growth_pct": 26.29
+    },
+    {
+      "country": "United Kingdom",
+      "fossil_start": 62.06,
+      "fossil_end": 35.07,
+      "change_pp": -26.99,
+      "slope_pp_per_year": -2.21,
+      "r2": 0.9,
+      "generation_twh_end": 284.16,
+      "generation_growth_pct": -15.95
+    },
+    {
+      "country": "Ireland",
+      "fossil_start": 74.98,
+      "fossil_end": 53.47,
+      "change_pp": -21.51,
+      "slope_pp_per_year": -2.2,
+      "r2": 0.88,
+      "generation_twh_end": 31.08,
+      "generation_growth_pct": 20.19
+    },
+    {
+      "country": "Angola",
+      "fossil_start": 47.18,
+      "fossil_end": 26.3,
+      "change_pp": -20.88,
+      "slope_pp_per_year": -2.16,
+      "r2": 0.58,
+      "generation_twh_end": 15.59,
+      "generation_growth_pct": 63.08
+    },
+    {
+      "country": "Finland",
+      "fossil_start": 26.78,
+      "fossil_end": 4.65,
+      "change_pp": -22.13,
+      "slope_pp_per_year": -2.04,
+      "r2": 0.92,
+      "generation_twh_end": 82.55,
+      "generation_growth_pct": 21.22
+    }
+  ],
+  "rising_fossil": [
+    {
+      "country": "Zambia",
+      "fossil_start": 2.82,
+      "fossil_end": 12.53,
+      "change_pp": 9.7,
+      "slope_pp_per_year": 0.77,
+      "r2": 0.29,
+      "generation_twh_end": 19.72,
+      "generation_growth_pct": 35.81
+    },
+    {
+      "country": "Mozambique",
+      "fossil_start": 1.34,
+      "fossil_end": 16.57,
+      "change_pp": 15.23,
+      "slope_pp_per_year": 0.95,
+      "r2": 0.3,
+      "generation_twh_end": 19.79,
+      "generation_growth_pct": 20.67
+    },
+    {
+      "country": "Laos",
+      "fossil_start": 0.0,
+      "fossil_end": 23.28,
+      "change_pp": 23.28,
+      "slope_pp_per_year": 0.98,
+      "r2": 0.09,
+      "generation_twh_end": 52.31,
+      "generation_growth_pct": 245.97
+    },
+    {
+      "country": "Myanmar",
+      "fossil_start": 37.04,
+      "fossil_end": 52.14,
+      "change_pp": 15.1,
+      "slope_pp_per_year": 1.71,
+      "r2": 0.75,
+      "generation_twh_end": 21.71,
+      "generation_growth_pct": 50.87
+    },
+    {
+      "country": "Ghana",
+      "fossil_start": 36.39,
+      "fossil_end": 63.78,
+      "change_pp": 27.39,
+      "slope_pp_per_year": 2.0,
+      "r2": 0.64,
+      "generation_twh_end": 24.27,
+      "generation_growth_pct": 85.55
+    }
+  ],
+  "nuclear": {
+    "peak_year": 1996,
+    "last_year": 2025,
+    "share_peak": 17.442834718745452,
+    "share_last": 8.849109691055933,
+    "nuclear_twh_peak": 2406.614990234375,
+    "nuclear_twh_last": 2811.570068359375,
+    "total_twh_peak": 13797.1552734375,
+    "total_twh_last": 31772.349609375,
+    "nuclear_growth_pct": 16.82674959510504,
+    "total_growth_pct": 130.28188767682875,
+    "share_if_total_frozen": 20.377896839156794,
+    "share_if_nuclear_frozen": 7.57455781464856,
+    "log_change_from_nuclear_output": 0.1555218786908789,
+    "log_change_from_total_growth": -0.8341339710971442
+  },
+  "archetypes": {
+    "k": 4,
+    "silhouette": {
+      "3": 0.37,
+      "4": 0.393,
+      "5": 0.376,
+      "6": 0.349,
+      "7": 0.352,
+      "8": 0.345
+    },
+    "sizes": {
+      "Gas-led": 32,
+      "Coal-led": 19,
+      "Diversified: Nuclear, Wind, Gas": 26,
+      "Hydro-led": 31
+    },
+    "centroids": {
+      "Gas-led": {
+        "coal": 3.7,
+        "gas": 71.6,
+        "oil": 8.3,
+        "nuclear": 2.7,
+        "hydro": 6.8,
+        "wind": 2.7,
+        "solar": 3.1,
+        "other_renewables": 1.0
+      },
+      "Coal-led": {
+        "coal": 52.8,
+        "gas": 14.8,
+        "oil": 3.1,
+        "nuclear": 1.2,
+        "hydro": 14.2,
+        "wind": 5.4,
+        "solar": 6.2,
+        "other_renewables": 2.4
+      },
+      "Diversified: Nuclear, Wind, Gas": {
+        "coal": 9.0,
+        "gas": 14.9,
+        "oil": 9.4,
+        "nuclear": 19.9,
+        "hydro": 13.8,
+        "wind": 15.4,
+        "solar": 9.8,
+        "other_renewables": 7.8
+      },
+      "Hydro-led": {
+        "coal": 5.7,
+        "gas": 8.0,
+        "oil": 3.6,
+        "nuclear": 1.5,
+        "hydro": 71.5,
+        "wind": 3.2,
+        "solar": 2.4,
+        "other_renewables": 4.1
+      }
+    }
+  },
+  "forecast": {
+    "best_model": "global",
+    "mae_by_horizon": {
+      "naive": {
+        "1": 2.78,
+        "2": 3.82,
+        "3": 4.12,
+        "4": 4.96,
+        "5": 5.9,
+        "6": 6.74,
+        "7": 7.16,
+        "8": 7.9,
+        "9": 8.19,
+        "10": 8.99
+      },
+      "linear": {
+        "1": 3.39,
+        "2": 4.26,
+        "3": 5.18,
+        "4": 5.96,
+        "5": 7.17,
+        "6": 8.15,
+        "7": 8.54,
+        "8": 9.26,
+        "9": 10.0,
+        "10": 10.93
+      },
+      "damped": {
+        "1": 2.95,
+        "2": 4.05,
+        "3": 4.69,
+        "4": 5.51,
+        "5": 6.73,
+        "6": 7.52,
+        "7": 8.27,
+        "8": 9.01,
+        "9": 9.38,
+        "10": 10.18
+      },
+      "global": {
+        "1": 3.14,
+        "2": 3.87,
+        "3": 4.03,
+        "4": 4.65,
+        "5": 5.5,
+        "6": 5.86,
+        "7": 6.21,
+        "8": 6.62,
+        "9": 6.86,
+        "10": 7.45
+      }
+    },
+    "mae_mean": {
+      "naive": 6.06,
+      "linear": 7.28,
+      "damped": 6.83,
+      "global": 5.42
+    },
+    "bias": {
+      "naive": -2.45,
+      "linear": -2.13,
+      "damped": -2.06,
+      "global": -0.85
+    },
+    "permutation_importance": {
+      "hydro": 1.327,
+      "ws_d5": 0.735,
+      "horizon": 0.659,
+      "ws": 0.522,
+      "d5": 0.3,
+      "coal": 0.275,
+      "d3": 0.264,
+      "nuclear": 0.185,
+      "d1": 0.178,
+      "gen_g5": 0.16,
+      "clean": 0.092
+    },
+    "n_backtest_points": 7128,
+    "clean_share_2035": {
+      "World": {
+        "point": 57.9,
+        "low": 49.0,
+        "high": 73.5
+      },
+      "China": {
+        "point": 56.6,
+        "low": 47.7,
+        "high": 72.3
+      },
+      "United States": {
+        "point": 61.1,
+        "low": 52.2,
+        "high": 76.7
+      },
+      "India": {
+        "point": 41.2,
+        "low": 32.3,
+        "high": 56.9
+      },
+      "Russia": {
+        "point": 41.5,
+        "low": 32.6,
+        "high": 57.2
+      },
+      "Japan": {
+        "point": 48.6,
+        "low": 39.8,
+        "high": 64.3
+      },
+      "Brazil": {
+        "point": 98.1,
+        "low": 89.2,
+        "high": 100.0
+      },
+      "Germany": {
+        "point": 77.6,
+        "low": 68.8,
+        "high": 93.3
+      },
+      "United Kingdom": {
+        "point": 80.3,
+        "low": 71.4,
+        "high": 96.0
+      }
+    },
+    "world_2035_by_model": {
+      "naive": 42.6,
+      "linear": 50.8,
+      "damped": 54.2,
+      "global": 57.9
+    }
+  }
+}
